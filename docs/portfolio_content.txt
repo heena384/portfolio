@@ -1,0 +1,162 @@
+PORTFOLIO CONTENT
+
+1. NAVIGATION BAR
+Logo: Heena.
+- Home
+- About
+- Projects
+- Experience
+- Contact
+- Resume (Download button)
+
+2. HERO SECTION
+Small heading: HELLO, I'M
+Main heading: Heena Sayed
+Job title: Frontend Developer
+
+Introduction:
+I build clean, responsive and user-friendly web experiences. I enjoy turning ideas into elegant interfaces and learning new technologies along the way.
+
+Buttons:
+- View My Work →
+- Contact Me
+
+Social links:
+- GitHub
+- LinkedIn
+- Email
+
+3. ABOUT ME SECTION
+Small heading: ABOUT ME
+Main heading: A developer who loves building things that make sense.
+
+Description:
+I'm a frontend developer with a keen interest in creating intuitive and visually appealing web applications. I enjoy solving problems, learning new tech and continuously improving my skills.
+
+Feature card 1: Problem Solver
+I enjoy turning complex problems into simple solutions.
+
+Feature card 2: Clean Code
+I write maintainable and scalable code.
+
+Feature card 3: Always Learning
+Constantly exploring new technologies and improving my skills.
+
+4. SKILLS SECTION
+Small heading: SKILLS
+Main heading: Technologies I work with
+
+Description:
+I'm comfortable working across the frontend stack and always eager to learn more.
+
+Technologies:
+- HTML5
+- CSS3
+- JavaScript
+- React
+- Next.js
+- Git
+- GitHub
+- Python
+- Figma
+- VS Code
+
+Note: Only include technologies you actually know or have experience using.
+
+5. PROJECTS SECTION
+Small heading: PROJECTS
+Main heading: Featured Projects
+Link: View all projects →
+
+Project 1: Taskly
+Description: A task management web app with a clean and intuitive interface.
+Technologies: React, CSS, Firebase
+Image: Task management application preview.
+
+Project 2: MealMate
+Description: A recipe web app with search, filtering and favorites.
+Technologies: React, API, CSS
+Image: Recipe application featuring food and meal suggestions.
+
+Project 3: DevBlog
+Description: A minimal blog platform for developers to share their thoughts.
+Technologies: HTML, CSS, JavaScript
+Image: Dark-themed developer blog preview.
+
+Each project card also has an external-link icon, which can link to the live project.
+
+Note: Taskly, MealMate and DevBlog are example project names from the mockup. Replace them with your actual projects if needed.
+
+6. WORK EXPERIENCE SECTION
+Small heading: EXPERIENCE
+Main heading: Work Experience
+
+Experience 1
+Position: Frontend Developer
+Company: Jobbersoft
+Duration: Jan 2024 – Present
+Description:
+Developing responsive web applications using React and modern frontend technologies. Collaborating with cross-functional teams to deliver high-quality products.
+
+Experience 2
+Position: Junior Frontend Developer
+Company: Jesstech
+Duration: Jun 2022 – Dec 2023
+Description:
+Worked on client projects, implemented UI designs and improved application performance.
+
+Important: The companies, dates and descriptions above are the text displayed in the mockup. Verify them against your actual experience before publishing your portfolio.
+
+7. CONTACT SECTION
+Small heading: CONTACT
+Main heading: Let's work together
+
+Description:
+I'm always open to discussing new opportunities, interesting projects or just a friendly chat.
+
+Example contact details shown in the mockup:
+- Email: heena@example.com
+- LinkedIn: linkedin.com/in/heenasayed
+- GitHub: github.com/heenasayed
+
+Button: Send a Message →
+
+Replace the example contact details with your actual email address and profile links.
+
+8. FOOTER
+Logo: Heena Sayed
+Navigation links: Home, About, Projects, Experience, Contact
+
+The footer also contains a circular back-to-top button.
+
+9. SUGGESTED HTML PAGE STRUCTURE
+<header>
+  <nav>
+    <!-- Logo, navigation links, theme and resume buttons -->
+  </nav>
+</header>
+
+<main>
+  <section id="home">
+    <!-- Hero section -->
+  </section>
+  <section id="about">
+    <!-- About me and feature cards -->
+  </section>
+  <section id="skills">
+    <!-- Technologies -->
+  </section>
+  <section id="projects">
+    <!-- Featured project cards -->
+  </section>
+  <section id="experience">
+    <!-- Work experience timeline -->
+  </section>
+  <section id="contact">
+    <!-- Contact information and message button -->
+  </section>
+</main>
+
+<footer>
+  <!-- Logo, navigation and back-to-top button -->
+</footer>

@@ -1,0 +1,89 @@
+/* Only what Bootstrap utilities can't do: theme colours and mockup details */
+
+.hero-banner {
+  --bs-border-color: var(--border);
+  padding: 48px 0 56px;
+}
+
+.hero-container {
+  max-width: var(--content-width);
+}
+
+/* Text */
+.hero-eyebrow {
+  color: var(--accent);
+  letter-spacing: 0.14em;
+}
+
+.hero-name {
+  font-size: clamp(2.75rem, 6vw, 4rem);
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+
+.hero-accent {
+  color: var(--accent);
+}
+
+.hero-muted {
+  color: var(--text-muted);
+}
+
+.hero-description {
+  max-width: 30rem;
+}
+
+/* Buttons: set Bootstrap's own button variables to your colours */
+.hero-btn {
+  --bs-btn-padding-x: 1.5rem;
+  --bs-btn-padding-y: 0.75rem;
+  --bs-btn-font-size: 0.9rem;
+  --bs-btn-border-radius: var(--radius-button);
+}
+
+.hero-btn-primary {
+  --bs-btn-bg: var(--accent);
+  --bs-btn-border-color: var(--accent);
+  --bs-btn-color: var(--bg);
+  --bs-btn-hover-bg: var(--accent-hover);
+  --bs-btn-hover-border-color: var(--accent-hover);
+  --bs-btn-hover-color: var(--bg);
+  --bs-btn-active-bg: var(--accent-hover);
+  --bs-btn-active-border-color: var(--accent-hover);
+  --bs-btn-active-color: var(--bg);
+}
+
+.hero-btn-outline {
+  --bs-btn-bg: transparent;
+  --bs-btn-border-color: var(--text-muted);
+  --bs-btn-color: var(--text);
+  --bs-btn-hover-bg: var(--accent-soft);
+  --bs-btn-hover-border-color: var(--text);
+  --bs-btn-hover-color: var(--text);
+  --bs-btn-active-bg: var(--accent-soft);
+  --bs-btn-active-border-color: var(--text);
+  --bs-btn-active-color: var(--text);
+}
+
+/* Social icons: plain, light-coloured, accent on hover */
+.hero-social {
+  color: var(--text);
+  transition: color 180ms ease;
+}
+
+.hero-social:hover {
+  color: var(--accent);
+}
+
+/* Image: arched top-left corner like the mockup */
+.hero-image {
+  border-top-left-radius: 160px;
+  max-height: 440px;
+  object-fit: cover;
+}
+
+@media (max-width: 991.98px) {
+  .hero-image {
+    border-top-left-radius: 96px;
+  }
+}

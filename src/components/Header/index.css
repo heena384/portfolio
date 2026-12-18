@@ -1,0 +1,160 @@
+.site-header {
+  transition: background 200ms ease;
+  background: var(--bg);
+  padding: 18px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-container {
+  max-width: var(--content-width);
+}
+
+/* Logo */
+.site-header .brand {
+  color: var(--text);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.site-header .brand span {
+  color: var(--accent);
+}
+
+/* Links */
+.main-nav {
+  gap: 28px;
+}
+
+.main-nav .nav-link {
+  position: relative;
+  padding: 6px 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: color 180ms ease;
+}
+
+.main-nav .nav-link:hover,
+.main-nav .nav-link.active {
+  color: var(--text);
+}
+
+/* Blue underline under the active link */
+.main-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--accent);
+  transform: translateX(-50%);
+  transition: width 180ms ease;
+}
+
+.main-nav .nav-link.active::after {
+  width: 22px;
+}
+
+/* Moon + Resume */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.theme-toggle {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 180ms ease;
+}
+
+.theme-toggle:hover {
+  background: var(--accent-soft);
+}
+
+.theme-toggle svg {
+  color: var(--accent);
+  width: 20px;
+  height: 20px;
+}
+
+.resume-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  color: var(--text);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-button);
+  transition: background 180ms ease;
+}
+
+.resume-btn:hover {
+  color: var(--text);
+  background: var(--accent-soft);
+}
+
+.resume-btn svg {
+  color: var(--accent);
+  width: 16px;
+  height: 16px;
+}
+
+/* Keyboard focus */
+.main-nav .nav-link:focus-visible,
+.theme-toggle:focus-visible,
+.resume-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+/* Mobile menu (below 992px) */
+@media (max-width: 991.98px) {
+  .site-header .navbar-collapse {
+    margin-top: 16px;
+    padding: 16px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-card);
+  }
+
+  .main-nav {
+    gap: 4px;
+    align-items: flex-start;
+  }
+
+  .main-nav .nav-link::after {
+    left: 0;
+    transform: none;
+  }
+
+  .header-actions {
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+  }
+
+  .site-header .navbar-toggler {
+    border-color: var(--border);
+  }
+}
+
+/* Light mode: thin line under the header so it stands out from the page */
+[data-bs-theme="light"] .site-header {
+  border-bottom: 1px solid var(--border);
+}
