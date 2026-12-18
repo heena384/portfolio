@@ -39,7 +39,7 @@ const HeroBanner = () => {
               Heena <span className="hero-accent">Sayed</span>
             </h1>
             <p className="hero-accent fs-2 fw-normal mb-3">
-              Frontend Developer
+              Software Developer
             </p>
             <p className="hero-muted fs-6 lh-lg mb-4 mx-auto mx-lg-0 hero-description">
               I build clean, responsive and user-friendly web experiences. I

@@ -12,7 +12,7 @@ Logo: Heena.
 2. HERO SECTION
 Small heading: HELLO, I'M
 Main heading: Heena Sayed
-Job title: Frontend Developer
+Job title: Software Developer
 
 Introduction:
 I build clean, responsive and user-friendly web experiences. I enjoy turning ideas into elegant interfaces and learning new technologies along the way.
@@ -31,7 +31,7 @@ Small heading: ABOUT ME
 Main heading: A developer who loves building things that make sense.
 
 Description:
-I'm a frontend developer with a keen interest in creating intuitive and visually appealing web applications. I enjoy solving problems, learning new tech and continuously improving my skills.
+I'm a software developer with a keen interest in creating intuitive and visually appealing web applications. I enjoy solving problems, learning new tech and continuously improving my skills.
 
 Feature card 1: Problem Solver
 I enjoy turning complex problems into simple solutions.
