@@ -1,0 +1,67 @@
+/* Only what Bootstrap utilities can't do: theme colours and mockup details */
+
+.about-section {
+  --bs-border-color: var(--border);
+  padding: 32px 0 24px;
+}
+
+.about-container {
+  max-width: var(--content-width);
+}
+
+/* Text */
+.about-eyebrow {
+  color: var(--accent);
+  letter-spacing: 0.14em;
+}
+
+.about-heading {
+  font-size: clamp(1.75rem, 3vw, 2rem);
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+}
+
+.about-muted {
+  color: var(--text-muted);
+}
+
+/* Image: arched top like the mockup */
+.about-image {
+  border-radius: 999px 999px 0 0;
+  object-fit: cover;
+}
+
+/* Quality cards: set Bootstrap's card variables to your colours */
+.about-card {
+  --bs-card-bg: var(--card);
+  --bs-card-border-color: var(--border);
+  --bs-card-border-radius: var(--radius-card);
+  --bs-card-color: var(--text);
+  --bs-card-title-color: var(--text);
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease;
+}
+
+.about-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent-soft);
+}
+
+.about-card-title {
+  font-size: 1.05rem;
+}
+
+.about-icon {
+  color: var(--accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-card {
+    transition: none;
+  }
+
+  .about-card:hover {
+    transform: none;
+  }
+}

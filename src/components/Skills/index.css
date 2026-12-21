@@ -1,0 +1,84 @@
+/* Only what Bootstrap utilities can't do: theme colours and mockup details */
+
+.skills-section {
+  --bs-border-color: var(--border);
+  padding: 48px 0 56px;
+}
+
+.skills-container {
+  max-width: var(--content-width);
+}
+
+/* Text */
+.skills-eyebrow {
+  color: var(--accent);
+  letter-spacing: 0.14em;
+}
+
+.skills-heading {
+  font-size: clamp(1.75rem, 3vw, 2rem);
+  letter-spacing: -0.02em;
+}
+
+.skills-muted {
+  color: var(--text-muted);
+}
+
+/* Skill chips */
+.skill-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  text-align: left;
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent-soft);
+}
+
+.skill-logo {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+/* Black logos (GitHub, Cursor, OpenRouter): white on the dark theme */
+.skill-logo-mono {
+  filter: invert(1);
+}
+
+[data-bs-theme="light"] .skill-logo-mono {
+  filter: none;
+}
+
+.skill-name {
+  color: var(--text);
+}
+
+.skills-group-title {
+  color: var(--text-subtle);
+  letter-spacing: 0.1em;
+}
+
+/* Text-only tags for skills without a logo */
+.skill-tag {
+  color: var(--text-muted);
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 4px 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skill-card {
+    transition: none;
+  }
+
+  .skill-card:hover {
+    transform: none;
+  }
+}

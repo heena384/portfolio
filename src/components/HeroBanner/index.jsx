@@ -42,9 +42,9 @@ const HeroBanner = () => {
               Software Developer
             </p>
             <p className="hero-muted fs-6 lh-lg mb-4 mx-auto mx-lg-0 hero-description">
-              I build clean, responsive and user-friendly web experiences. I
-              enjoy turning ideas into elegant interfaces and learning new
-              technologies along the way.
+              I build clean, responsive web apps and use AI to work smarter,
+              turning ideas into polished, user-friendly products faster
+              than ever.
             </p>
 
             <Stack

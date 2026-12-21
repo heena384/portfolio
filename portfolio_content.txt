@@ -15,7 +15,7 @@ Main heading: Heena Sayed
 Job title: Software Developer
 
 Introduction:
-I build clean, responsive and user-friendly web experiences. I enjoy turning ideas into elegant interfaces and learning new technologies along the way.
+I build clean, responsive web apps and use AI to work smarter, turning ideas into polished, user-friendly products faster than ever.
 
 Buttons:
 - View My Work →
@@ -28,19 +28,19 @@ Social links:
 
 3. ABOUT ME SECTION
 Small heading: ABOUT ME
-Main heading: A developer who loves building things that make sense.
+Main heading: Building smarter web apps, with AI as my co-pilot.
 
 Description:
-I'm a software developer with a keen interest in creating intuitive and visually appealing web applications. I enjoy solving problems, learning new tech and continuously improving my skills.
+I'm a software developer who pairs solid web fundamentals with modern AI tools. AI helps me move from idea to working product faster, while I focus on what matters most: clear, reliable and genuinely useful experiences for people.
 
-Feature card 1: Problem Solver
-I enjoy turning complex problems into simple solutions.
+Feature card 1: AI-Assisted Builder
+I use AI tools to prototype and ship faster, without cutting corners.
 
 Feature card 2: Clean Code
-I write maintainable and scalable code.
+Whether I or an AI wrote the first draft, I review and refine every line.
 
 Feature card 3: Always Learning
-Constantly exploring new technologies and improving my skills.
+Exploring LLMs, prompt design and AI-powered features as the field evolves.
 
 4. SKILLS SECTION
 Small heading: SKILLS
